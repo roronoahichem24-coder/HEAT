@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitMindLife</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f7f9fc;
+        color: #333;
+    }
+    header {
+        background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1') no-repeat center center/cover;
+        color: white;
+        text-align: center;
+        padding: 120px 20px;
+    }
+    header h1 {
+        font-size: 3rem;
+        margin: 0;
+    }
+    nav {
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+    section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+    h2 {
+        text-align: center;
+        color: #0077b6;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        text-align: center;
+        padding-bottom: 10px;
+    }
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    iframe {
+        width: 100%;
+        height: 200px;
+        border: none;
+    }
+    footer {
+        background: #0077b6;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Transform Your Body & Mind</h1>
+    <p>Fitness • Nutrition • Mindfulness</p>
+</header>
+
+<nav>
+    <a href="#gym">Gym</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#mindfulness">Mindfulness</a>
+    <a href="#quotes">Quotes</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="gym">
+    <h2>Gym Training</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1594737625785-cab070f1a9b3" alt="Strength">
+            <h3>Strength Training</h3>
+            <iframe src="https://www.youtube.com/embed/U0bhE67HuDY"></iframe>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1" alt="Cardio">
+            <h3>Cardio & Endurance</h3>
+            <iframe src="https://www.youtube.com/embed/ml6cT4AZdqI"></iframe>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" alt="Flexibility">
+            <h3>Flexibility & Mobility</h3>
+            <iframe src="https://www.youtube.com/embed/BdfTuxdfYHU"></iframe>
+        </div>
+    </div>
+</section>
+
+<section id="nutrition">
+    <h2>Nutrition for Success</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Healthy Meal">
+            <h3>Balanced Meals</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556912998-c57cc6b63cd7" alt="Smoothies">
+            <h3>Energy Smoothies</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Meal Prep">
+            <h3>Meal Prepping</h3>
+        </div>
+    </div>
+</section>
+
+<section id="mindfulness">
+    <h2>Mindfulness & Self Love</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527236438218-d82077ae1f85" alt="Meditation">
+            <h3>Meditation Practice</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515162305281-9d7d0b27be8c" alt="Nature Walk">
+            <h3>Daily Gratitude</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507537297725-24a1c029d3ca" alt="Yoga">
+            <h3>Yoga & Breathing</h3>
+        </div>
+    </div>
+</section>
+
+<section id="quotes">
+    <h2>Motivational Quotes</h2>
+    <p style="text-align:center; font-size:1.2rem;">
+        "Discipline is the bridge between goals and accomplishment." <br>
+        "Your body can stand almost anything. It’s your mind you have to convince." <br>
+        "Fall in love with taking care of yourself."
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p style="text-align:center;">Email: info@fitmindlife.com</p>
+</section>
+
+<footer>
+    <p>© 2025 FitMindLife. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
